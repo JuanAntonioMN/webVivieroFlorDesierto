@@ -1,0 +1,73 @@
+---
+import Cactu from '../components/Cactu.astro';
+
+const {class:className}=Astro.props
+const cactus=[
+    {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+     {
+        "imagen":"cactu.jpg",
+        "alt":"savila",
+        "titulo":"Savila",
+        "precio":35
+    },
+    
+     
+]
+---
+
+<section class={`${className} w-full grid grid-cols-4  gap-5 py-3`}>
+
+    {
+        cactus.map(cactu=>(
+            <Cactu cactu={cactu}/>
+        ))
+    }
+
+</section>

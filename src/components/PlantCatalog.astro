@@ -1,0 +1,68 @@
+---
+
+import Planta from "./Planta.astro"
+const {class:className}=Astro.props;
+const plantas=[
+    {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+    {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+    {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+      {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+      {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+      {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+   {
+    "Imagen":"imagen",
+    "Marca":"Vivero flor del desierto",
+    "Titulo":"Nombre de la planta",
+    "Descripcion":"Descripción de la planta",
+    "Precio":250
+    },
+]
+--- 
+ 
+ <section class={`w-full ${className} grid grid-cols-3 gap-5`}>
+   
+    {
+        plantas.map((planta)=>(
+            <Planta planta={planta}/>
+        ))
+    }
+
+    
+   
+ </section>

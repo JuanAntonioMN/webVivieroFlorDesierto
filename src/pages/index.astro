@@ -1,11 +1,61 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import PlantCatalog from '../components/PlantCatalog.astro'
+import Titulo from '../components/Titulo.astro';
+import CactusCatalog from '../components/CactusCatalog.astro';
 ---
 
 <Layout>
-	<Welcome />
+
+ <header class="w-full h-screen flex flex-col  px-5 gap-y-5" >
+  <Nav/>
+  <Hero/>
+ </header>
+
+ <main class="w-full h-auto grid grid-cols-2 grid-rows-7 my-10 px-5 gap-2">
+  <Titulo class="col-span-2 row-span-1" titulo="Catálogo de plantas"/>
+  <PlantCatalog class="col-span-2 row-span-6 "/>
+ </main>
+
+ <section class="w-full h-auto  grid grid-cols-2 grid-rows-7 my-10 px-5 gap-2">
+  <Titulo class="col-span-2 row-span-1" titulo="Cactus y soculentas" />
+  <CactusCatalog class="col-span-2 row-span-6 "/>
+ </section>
+
+  <section class="w-full h-screen my-10 px-5 grid grid-rows-7 ">
+   <article class="row-span-6 grid grid-cols-4 grid-rows-2">
+    <div class="col-span-2 row-span-2 bg-gray-200 grid grid-cols-4 grid-rows-6">
+        <div class="col-span-4 row-span-1 p-10">
+             <Titulo class="row-span-1" titulo="Cactus y Fertilizantes y sustrato" />
+
+        </div>
+
+        <div class="col-span-1 row-span-4">
+
+        </div>
+
+        <div class="col-span-3 row-span-4 bg-gray-400">
+
+        </div>
+        <div class="col-span-4 row-span-1">
+
+        </div>
+
+    </div>
+    <div class="col-span-2 row-span-1 bg-gray-600 grid grid-cols-2 grid-rows-2">
+        <div class="col-span-1 row-span-2 bg-blue-400">
+            <h4 class="font-bold text-3xl">Fertilizantes</h4>
+            <a href="/" class="bg-black px-5 py-2 text-white">comprar</a>
+        </div>
+        <div class="col-span-1 row-span-2"></div>
+
+    </div>
+    <div class="col-span-2 row-span-1 bg-gray-500"></div>
+  </article>
+ </section>
+
+
+
 </Layout>

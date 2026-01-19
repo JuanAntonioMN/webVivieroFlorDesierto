@@ -1,0 +1,21 @@
+---
+    const {cactu}=Astro.props
+---
+
+    <div class="grid grid-rows-6 p-2 gap-2">
+        <div class="rounded-2xl shadow shadow-gray-300 row-span-6">
+            <img src={`/public/img/cactus/${cactu.imagen}`} alt={cactu.alt} class="w-full h-full object-cover rounded-2xl">
+        </div>
+        <div>
+            <h3 class="text-xl">{cactu.titulo}</h3>
+            <span>${cactu.precio}</span>
+        </div>
+    </div>
+   
+
+   
+
+
+    
+
+
