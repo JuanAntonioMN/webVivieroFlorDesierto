@@ -1,0 +1,16 @@
+---
+import Icono from '../components/Icono.astro'
+ const {Ubicacion}=Astro.props
+---
+<div class="col-span-1 row-span-1 grid grid-cols-5 grid-rows-2">
+                <div class="col-span-1 row-span-2  grid justify-items-center content-center">
+                <Icono class="w-10 h-10" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" paths={Ubicacion.Icono}/>
+                 
+              
+                </div>
+                <div class="col-span-4 row-span-2 ">
+                    <span class="text-xl font-semibold">{Ubicacion.Titulo}</span>
+                    <p class="text-md">{Ubicacion.Texto}</p>
+                </div>
+
+</div>

@@ -1,0 +1,16 @@
+---
+const {class:className,fill,viewBox,strokeWidth,stroke,paths=[]}=Astro.props
+---
+<svg xmlns="http://www.w3.org/2000/svg" fill={fill} class={className} viewBox={viewBox} stroke-width={strokeWidth} stroke={stroke} >
+    {
+        paths.map((d)=>{
+            return <path
+            d={d.path}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill={d.fill}
+          
+            />
+        })
+    }
+</svg>

@@ -1,5 +1,6 @@
 ---
 import "../styles/globla.css"
+import Contacto from "../components/Contacto.astro"
 ---
 <!doctype html>
 <html lang="en">
@@ -10,8 +11,9 @@ import "../styles/globla.css"
 		<meta name="generator" content={Astro.generator} />
 		<title>Vivero flor del desierto</title>
 	</head>
-	<body class="bg-gray-50">
+	<body>
 		<slot />
+		<Contacto/>
 	</body>
 </html>
 
